@@ -26,3 +26,4 @@
 1. Установите Railway CLI:
 ```bash
 npm i -g @railway/cli"# VapeStoreBOT" 
+"# smokebot" 
